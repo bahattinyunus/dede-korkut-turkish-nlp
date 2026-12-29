@@ -1,9 +1,6 @@
 
 # 🌌 DedeKorkutNLP: Geçmişin Hikmeti, Geleceğin Zekası
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Dede Korkut Cyber Sage](assets/banners/hero_banner.png)
 
 <div align="center">
